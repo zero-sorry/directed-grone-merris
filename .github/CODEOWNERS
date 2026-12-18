@@ -1,0 +1,9 @@
+# Protect verification gates, toolchains, manifests, and repository governance
+/.github/ @drobinson-zs
+/SHA256SUMS @drobinson-zs
+/CITATION.cff @drobinson-zs
+/LICENSE @drobinson-zs
+/verify/ @drobinson-zs
+/lean/scripts/gate.sh @drobinson-zs
+/lean/lean-toolchain @drobinson-zs
+/lean/lakefile.* @drobinson-zs

@@ -1,0 +1,16 @@
+name = "DirectedGroneMerris"
+version = "2.0.0"
+keywords = ["math", "spectral graph theory", "laplacian", "linear algebra"]
+defaultTargets = ["DirectedGroneMerris"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "DirectedGroneMerris"

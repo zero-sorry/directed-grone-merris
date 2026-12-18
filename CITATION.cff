@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use or build upon this work, please cite it using the metadata below."
+type: software
+title: "Verification materials for A Convex-Hull Dual Frame for Laplacian Eigenvalue Sums: Short Proofs of Grone-Merris-Bai, Brouwer's Inequality, and Directed Extensions"
+authors:
+  - family-names: "Robinson"
+    given-names: "David"
+    orcid: "https://orcid.org/0009-0007-5405-8960"
+    affiliation: "Zero-Sorry Research"
+    email: "zerosorry@proton.me"
+version: "2.3"
+date-released: "2026-12-18"
+repository-code: "https://github.com/zero-sorry/directed-grone-merris"
+url: "https://github.com/zero-sorry/directed-grone-merris"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+keywords:
+  - "graph Laplacian"
+  - "Grone-Merris inequality"
+  - "Brouwer's Laplacian conjecture"
+  - "directed graphs"
+  - "sums of eigenvalues"
+  - "convex polytopes"
+  - "divergence theorem"
+  - "Lean 4"
+preferred-citation:
+  type: article
+  title: "A Convex-Hull Dual Frame for Laplacian Eigenvalue Sums: Short Proofs of Grone-Merris-Bai, Brouwer's Inequality, and Directed Extensions"
+  authors:
+    - family-names: "Robinson"
+      given-names: "David"
+      orcid: "https://orcid.org/0009-0007-5405-8960"
+  year: "2026"
+  version: "2.3"
+  url: "https://github.com/zero-sorry/directed-grone-merris/blob/main/PAPER.md"
+  abstract: "We introduce an elementary convex-geometry construction that yields a one-line proof of the Grone-Merris-Bai theorem, a three-line proof of Brouwer's Laplacian inequality without split graphs, and weighted, signed, and directed extensions of both for every order n and every 1 <= k <= n - 1. Embedding a k-dimensional invariant subspace of the quotient Laplacian into R^k and applying the divergence theorem to a triangulated convex-hull boundary produces a dual-frame matrix Theta in [0,1]^(n x n) cospectral with K_{k+1} disjoint union (n-k-1)K_1, acting as a fractional (k+1)-clique. Includes a 2-3 page specialist note, companion Part II supplement, exact C++17/Python checks, and a 0-sorry Lean 4 algebraic/combinatorial core."
+  notes: "Manuscript under CC BY 4.0"
